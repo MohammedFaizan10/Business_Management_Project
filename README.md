@@ -1,4 +1,4 @@
-# Business Management Web Application : <br>
+# BizFlow — Business Management System : <br>
 
 ![home (2)](https://github.com/SuhasKamate/Business_Management_Project/assets/126138738/e8db8f17-72d6-42a0-b264-def0bf883bbf)
 
@@ -35,7 +35,7 @@
 
 ## Installation :
 
-1. Clone the repository : $ git clone https://github.com/SuhasKamate/Business_Management_Project.git <br>
+1. Clone the repository : $ git clone https://github.com/MohammedFaizan10/Business_Management_Project.git <br>
 
 2. Import the project inside STS/Eclipse : <br>
      - Open STS/Eclipse > file > import > maven > existing project > browse > finish . <br>
@@ -54,6 +54,7 @@
 7.Now your tables will be created in the databse. <br>
    - You have to add one admin data manually to login as admin, So add one admin data. <br>
     
+
 
 
 
@@ -76,7 +77,6 @@ server.port=2330[Optional] <br>
 ## WorkFlow :
 
 ![workflow](https://github.com/SuhasKamate/Business_Management_Project/assets/126138738/aea72470-49c8-41a4-8974-48737638ae19)
-
 
 
 
@@ -115,3 +115,11 @@ server.port=2330[Optional] <br>
 ### Exception page
 
 ![exceptionPage](https://github.com/SuhasKamate/Business_Management_Project/assets/126138738/4349a429-61ff-4ecd-a463-2900874e1ea5)
+
+
+---
+
+## Author
+
+**Mohammed Faizan**  
+GitHub: [https://github.com/MohammedFaizan10](https://github.com/MohammedFaizan10)
